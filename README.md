@@ -3,14 +3,14 @@
 <!-- clone-stats:start -->
 <p align="center">
   <a href="https://github.com/XinzeLee/nn-playground/graphs/traffic">
-    <img src="https://img.shields.io/badge/Total_Clones-128-7c3aed?style=flat-square" alt="Total tracked repository clones: 128" />
+    <img src="https://img.shields.io/badge/Total_Clones-160-7c3aed?style=flat-square" alt="Total tracked repository clones: 160" />
   </a>
   <a href="https://github.com/XinzeLee/nn-playground/graphs/traffic">
-    <img src="https://img.shields.io/badge/Unique_Clones-61-b45309?style=flat-square" alt="Unique repository cloners in the past 14 days: 61" />
+    <img src="https://img.shields.io/badge/Unique_Clones-50-b45309?style=flat-square" alt="Unique repository cloners in the past 14 days: 50" />
   </a>
 </p>
 
-<p align="center"><sub>GitHub traffic (monitoring started on November 24, 2026) · cumulative tracked clones · Till 2026-12-02 UTC</sub></p>
+<p align="center"><sub>GitHub traffic (monitoring started on November 24, 2026) · cumulative tracked clones · Till 2026-12-08 UTC</sub></p>
 <!-- clone-stats:end -->
 
 An interactive playground for learning and practicing key machine learning concepts. Explore classification, neural networks, feature selection, training, and regularization by changing settings and watching the results in real time. A physics-informed spiral model also illustrates how prior knowledge can be built into a network.
