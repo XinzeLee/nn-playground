@@ -1,62 +1,282 @@
-:root{font-family:Inter,"Segoe UI",Arial,sans-serif;color:#293c3a;background:#f5f7f6;font-synthesis:none;--ink:#263c39;--muted:#7b8b85;--teal:#168879;--violet:#9474b7;--line:#dce6e1}
-*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:linear-gradient(180deg,#f9fbfa 0,#f3f6f4 100%)}button,select,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.4}
-.masthead{background:linear-gradient(120deg,#193d3e,#234d48);color:#eff8f6;box-shadow:0 2px 7px #102f2d26}.mast-inner{max-width:1480px;margin:auto;padding:15px 32px;display:flex;align-items:center;justify-content:space-between;min-height:68px}.masthead h1{font-size:23px;font-weight:300;letter-spacing:-.5px;margin:0 0 2px}.masthead h1 strong{font-weight:700}.masthead p{font-size:12px;color:#bed4cd;margin:0}.mast-mark{display:flex;gap:7px;align-items:center;opacity:.85}.mast-mark span{width:8px;height:8px;border-radius:50%;background:#78cbb6;box-shadow:inset 0 1px 1px #fff8}.mast-mark span:nth-child(2),.mast-mark span:nth-child(4){width:13px;height:13px;background:#b9a5d8}.mast-mark span:nth-child(3){width:18px;height:18px;background:#eff8f6}
-main{max-width:1480px;margin:auto}.toolbar{display:flex;align-items:center;gap:clamp(14px,2.4vw,34px);background:linear-gradient(#fff,#fbfcfb);border-bottom:1px solid #d9e2de;box-shadow:0 2px 5px #234c4210;padding:12px 32px;min-height:76px}.toolbar label,.epoch{display:flex;flex-direction:column;gap:4px;color:#74857f;font-size:11px;min-width:100px}.toolbar select{color:#273e39;border:0;border-bottom:1px solid #cddbd4;background:transparent;padding:3px 15px 5px 0;min-width:95px;font-size:13px}.transport{display:flex;gap:7px;align-items:center}.transport button,.layer-controls button{border:0}.icon-button{background:transparent;color:#365b52;font-size:22px;width:30px;height:38px}.play{width:44px;height:44px;border-radius:50%;background:linear-gradient(145deg,#21a393,#107b70);color:white;font-size:16px;padding-left:5px;box-shadow:0 2px 5px #0e716244,inset 0 1px 1px #ffffff70}.epoch{min-width:87px}.epoch strong{font-size:21px;color:#263b38;font-weight:500;font-variant-numeric:tabular-nums}
-.workspace{padding:22px 32px 14px;display:grid;grid-template-columns:180px minmax(400px,1fr) 300px;gap:28px;align-items:start}.workspace>section{min-width:0}h2{font-size:14px;text-transform:uppercase;letter-spacing:.055em;font-weight:650;margin:0 0 6px}.hint{color:#82918c;font-size:12px;line-height:1.35;margin:0}.datasets{display:flex;gap:6px;margin:10px 0 15px}.dataset{padding:4px;background:transparent;border:1px solid transparent;border-radius:4px;color:#5c7069;text-align:center;font-size:10px}.dataset canvas{display:block;width:68px;height:68px;background:#fff;border:1px solid #e3ebe7;border-radius:3px;margin-bottom:5px}.dataset.selected{border-color:#178b7d;background:#fff;box-shadow:0 2px 5px #173b2f0d}.slider-label{font-size:11px;color:#596e67;display:flex;justify-content:space-between;margin-top:16px}.slider-label output{color:#28433b;font-weight:600}input[type=range]{width:100%;accent-color:#198879;height:4px;display:block;margin:9px 0 0}.text-button{background:none;border:0;padding:0;color:#147d6f;font-weight:650;font-size:12px;margin:20px 0}.physics-control{border-top:1px solid var(--line);padding-top:14px}.switch-label{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;font-weight:650}.switch-label small{font-weight:400;display:block;color:#899992;margin-top:4px}.switch{position:relative;display:block;width:34px;height:20px;flex-shrink:0}.switch input{position:absolute;opacity:0}.switch span{display:block;background:#c9d5cf;border-radius:20px;width:34px;height:20px;cursor:pointer;box-shadow:inset 0 1px 2px #102e2422}.switch span:after{content:"";display:block;background:white;width:14px;height:14px;border-radius:50%;position:absolute;left:3px;top:3px;transition:.15s;box-shadow:0 1px 2px #1d4c3d33}.switch input:checked+span{background:#198879}.switch input:checked+span:after{transform:translateX(14px)}.switch input:focus-visible+span{outline:2px solid #674a91;outline-offset:2px}.switch input:disabled+span{opacity:.5;cursor:not-allowed}.physics-control p{font-size:10px;color:#8b9c95;line-height:1.4;margin:8px 0}
-.section-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;min-height:39px}.layer-controls{display:flex;align-items:center;gap:4px;white-space:nowrap;font-size:11px;color:#50675e}.layer-controls button{width:25px;height:25px;border-radius:50%;background:linear-gradient(#f7faf8,#e4ebe7);box-shadow:0 1px 2px #2c5a481f;color:#445e55;font-size:18px}.layer-controls span{margin-left:4px}.features{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 0}.feature{background:#eaf0ec;border:1px solid transparent;border-radius:3px;padding:4px 8px;font-size:11px;color:#8b9c94}.feature.active{background:#e2f2eb;border-color:#9acbb9;color:#216f60}.network-drawing{height:330px;width:100%;position:relative;margin-top:0}.network-drawing svg{width:100%;height:100%;overflow:visible}.layer-buttons{position:absolute;display:flex;gap:3px;transform:translateX(-50%);top:2px;align-items:center;font-size:10px;color:#698077;white-space:nowrap}.layer-buttons button{background:linear-gradient(#f8fbf9,#e3ebe6);border:0;border-radius:50%;width:22px;height:22px;color:#44605a;box-shadow:0 1px 2px #22433719}.neuron-preview{position:absolute;width:110px;height:110px;image-rendering:pixelated;border:3px solid white;box-shadow:0 3px 14px #1c423f40;pointer-events:none;z-index:2}.network-drawing.physics-network{height:230px}
-.physics-edge{stroke:#a5bab0;stroke-width:1.6}.trainable-edge{stroke:#9b70be;stroke-width:2;stroke-dasharray:4 3}.physics-node{fill:#fff;stroke:#379b85;stroke-width:1.6;filter:drop-shadow(0 2px 2px #2448381a)}.physics-node-text{font-size:14px;fill:#235b4b;font-weight:600}.physics-caption{font-size:9px;fill:#82928b;letter-spacing:.08em;font-weight:650}.physics-formula{font-size:10px;fill:#768981}.physics-key{font-size:9px;fill:#8b69a8;letter-spacing:.06em;font-weight:700}.parameter-badge rect{fill:#f1eaf7;stroke:#b390cd;stroke-width:1.2}.parameter-badge text{font-size:11px;fill:#6d458f;font-weight:700}
-.physics-detail{border-top:1px solid #dbe6df;padding-top:10px}.parameter-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}.parameter-heading h3{font-size:12px;margin:0;color:#37564b;font-weight:650}.parameter-heading>div>span{font-size:10px;color:#8b9c94}.chart-key{display:flex;align-items:center;gap:5px;color:#73867c;font-size:10px;white-space:nowrap}.key-line,.key-truth{display:inline-block;width:16px;border-top:2px solid #168879}.key-truth{border-color:#84948d;border-top-style:dashed;margin-left:5px}.parameter-charts{display:grid;grid-template-columns:1fr 1fr;gap:15px}.parameter-chart{min-width:0}.chart-title{display:flex;align-items:baseline;gap:6px;font-size:11px;color:#526b60}.chart-title strong{color:#168879;font-size:14px;font-weight:650;font-variant-numeric:tabular-nums}.chart-title small{margin-left:auto;color:#81918b;font-size:10px;white-space:nowrap}.parameter-chart canvas{width:100%;height:85px;display:block}
-.losses{display:flex;gap:36px;margin:10px 0 2px}.losses span{display:block;color:#81928a;font-size:10px}.losses strong{display:block;margin-top:2px;font-size:17px;font-weight:500;font-variant-numeric:tabular-nums}.losses div:first-child strong{color:#168879}.loss-dot{display:inline-block;width:6px;height:6px;border-radius:50%;margin-right:5px;vertical-align:middle}.train-dot{background:#168879}.test-dot{background:#9474b7}#loss-chart{width:100%;height:75px;display:block;margin:1px 0 5px}.plot-wrap{position:relative;width:min(100%,280px);margin:0 auto}.plot-wrap canvas{width:100%;display:block;background:#fff;border:1px solid #d6e4dc;box-shadow:0 2px 7px #23483b18}.axis-x,.axis-y{position:absolute;color:#526f62;font-size:11px}.axis-x{right:4px;bottom:4px}.axis-y{left:5px;top:4px}.legend{display:flex;align-items:center;gap:9px;color:#788e83;font-size:10px;margin:8px 0}.legend span{white-space:nowrap}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:3px}.positive{background:#138d7d}.negative{background:#8c6cb3}.legend-gradient{height:6px;min-width:35px;flex:1;background:linear-gradient(90deg,#ab8bc9,#f3f4f0,#65bca9);border-radius:3px}.options{border-top:1px solid #dce6e0;padding-top:9px;display:flex;gap:15px;flex-wrap:wrap;color:#687f73;font-size:11px}.options input{accent-color:#198879;vertical-align:middle}
-footer{padding:2px 32px 18px;font-size:10px;color:#93a49a}footer a{color:#638a79}button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #7659a2;outline-offset:2px}
+:root {
+  --ink:#192f44;
+  --muted:#546b7d;
+  --teal:#007d70;
+  --violet:#8050bf;
+  --line:#dce5eb;
+  --gutter:clamp(16px,2.4vw,40px);
+  color:var(--ink);
+  background:#f2f6f9;
+  font:14px/1.4 "Segoe UI",system-ui,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body,h1,h2,h3,p,figure {margin:0}
+button,input,select {font:inherit;color:inherit;accent-color:var(--teal)}
+button,select,input[type=range],input[type=checkbox] {cursor:pointer}
+button {background:none;border:0;padding:0}
+button:disabled,select:disabled,input:disabled {opacity:.52;cursor:not-allowed}
+:focus-visible {outline:3px solid #9e75df;outline-offset:2px}
+select {background:white;border:1px solid #cfdae2;border-radius:6px;padding:5px 7px;color:var(--ink);font-size:13px}
+select:hover:not(:disabled) {border-color:var(--teal)}
+main,.mast-inner {max-width:1640px;margin:auto}
+.masthead {
+  background:radial-gradient(ellipse at 94% 130%,#155962,transparent 54%),linear-gradient(106deg,#10283c,#113947);
+  color:white;
+}
+.mast-inner {min-height:84px;padding:12px var(--gutter);display:flex;align-items:center;gap:clamp(18px,3vw,56px)}
+.astra-brand {color:#fff;text-decoration:none}
+.astra-brand strong {display:flex;align-items:center;font-size:20px;gap:5px;font-weight:650;line-height:1.2}
+.astra-brand svg {width:25px;height:25px;color:#6de5ce;margin-right:5px}
+.astra-brand strong u {text-decoration:none;font-weight:800;letter-spacing:.04em}
+.astra-brand small {display:block;color:#b7d4dc;font-size:10px;line-height:1.35;margin-top:4px}
+.astra-brand span {display:block}
+.mast-copy {border-left:1px solid #ffffff36;padding-left:clamp(18px,3vw,54px)}
+h1 {font-size:clamp(17px,1.55vw,24px);letter-spacing:-.025em;font-weight:550}
+.mast-copy p {font-size:13px;color:#b9dcd9;margin-top:3px}
+.github-link {margin-left:auto;display:grid;place-items:center;width:40px;height:40px;border:1px solid #ffffff3d;border-radius:50%;color:white;flex-shrink:0}
+.github-link:hover {background:#ffffff26}
+.github-link svg {width:22px;height:22px}
+.toolbar {
+  padding:13px var(--gutter);
+  display:flex;align-items:center;gap:clamp(12px,2vw,36px);
+  background:#fff;border-bottom:1px solid var(--line);box-shadow:0 3px 10px #152e4106;
+}
+.toolbar label,.epoch {display:grid;gap:4px;font-size:12px;color:var(--muted);font-weight:500;min-width:0}
+.toolbar label {flex:1;max-width:170px}
+.toolbar .timeline-control {margin-left:auto;flex:1.4;max-width:192px}
+.toolbar select {width:100%;height:33px;font-weight:500}
+.transport {display:flex;align-items:center;gap:6px}
+.transport button {display:grid;place-items:center;border-radius:50%;width:34px;height:34px}
+.transport svg {width:22px;height:22px}
+.transport .play {background:var(--teal);color:white;width:46px;height:46px;box-shadow:0 4px 10px #00857533}
+#fast {border-radius:6px;border:1px solid #b6dbd4;background:#effbf8;font-size:12px;color:#006c61;font-weight:650;width:48px;height:32px}
+#fast:hover {background:#dbf5f0}
+.play.playing path:first-child,.play:not(.playing) path:last-child {display:none}
+.play:hover {background:#00665c}
+.icon-button:hover,.layer-controls button:hover:enabled,.neuron-controls button:hover:enabled {background:#dff4ef;color:#006958}
+.epoch {padding-right:clamp(10px,2.2vw,36px);border-right:1px solid var(--line)}
+.epoch strong {font-size:24px;font-weight:600;line-height:33px;color:var(--ink);letter-spacing:-.025em}
+.workspace {
+  display:grid;grid-template-columns:clamp(214px,17.5vw,260px) minmax(0,1fr) clamp(304px,25vw,384px);
+  align-items:stretch;gap:clamp(12px,1.35vw,22px);padding:20px var(--gutter) 0;
+}
+.workspace>section {background:white;border-radius:14px;border:1px solid var(--line);box-shadow:0 2px 5px #18314a06;padding:clamp(14px,1.35vw,22px);min-width:0}
+h2 {font-size:19px;letter-spacing:-.02em;font-weight:650;line-height:1.3}
+.hint,#physics-help,.switch-label small {color:var(--muted);font-size:12px;line-height:1.45}
+.hint {margin-top:4px}
+.datasets {display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:16px 0 22px}
+.dataset {border:1px solid #d6e1e8;background:white;border-radius:10px;padding:5px 3px 8px;color:#425c70;font-size:12px;font-weight:500}
+.dataset canvas {width:100%;max-width:100px;display:block;margin:auto}
+.dataset:hover,.feature:hover {border-color:var(--teal)}
+.dataset.selected {background:#effbf8;color:#006c61;border-color:#008575;box-shadow:inset 0 0 0 1px #008575}
+.slider-label,.switch-label {display:flex;align-items:center;justify-content:space-between;gap:5px;font-size:13px;font-weight:550}
+.slider-label output {color:var(--teal);font-weight:650}
+input[type=range] {width:100%;margin:8px 0 18px;height:16px}
+@media (min-width:961px) and (max-height:740px) {
+  .data-panel .datasets {margin:10px 0 14px}
+  .data-panel input[type=range] {margin:6px 0 14px}
+  .data-panel .physics-control {margin-top:14px;padding-top:12px}
+}
+.text-button {font-size:13px;font-weight:600;color:var(--teal);width:100%;border:1px solid #b6dbd4;border-radius:7px;padding:8px 0}
+.text-button:hover {background:#eaf9f5}
+.physics-control {margin-top:20px;padding-top:19px;border-top:1px solid var(--line)}
+.switch-label {cursor:pointer}
+.switch-label small {display:block;margin-top:4px;font-weight:400}
+.switch {position:relative;flex:none;width:36px;height:21px}
+.switch input {position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0}
+.switch span {display:block;background:#aabad0;border-radius:20px;padding:3px;pointer-events:none}
+.switch span:after {content:"";display:block;width:15px;height:15px;border-radius:50%;background:white}
+.switch input:checked+span {background:var(--teal)}
+.switch input:checked+span:after {transform:translateX(15px)}
+.switch input:disabled+span {background:#d4dfe6}
+.switch input:focus-visible+span {outline:3px solid var(--violet)}
+#physics-help {margin-top:10px}
+.network-panel {display:flex;flex-direction:column}
+.section-heading,.layer-controls,.features,.parameter-heading,.chart-key,.weight-key,.chart-title,.chart-scale,.loss-chart-heading,.legend,.options {display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.section-heading,.parameter-heading,.loss-chart-heading {justify-content:space-between}
+.section-heading {align-items:flex-start}
+.layer-controls {font-size:12px;gap:5px;color:var(--muted)}
+.layer-controls span {order:-1;margin-right:5px}
+.layer-controls button,.neuron-controls button {background:#fff;border-radius:6px;border:1px solid #cfdde3;line-height:1;width:25px;height:25px;font-size:17px;color:#26465b}
+.features {margin:18px 0 20px;font-size:14px}
+.features:before {content:"Inputs";color:var(--muted);font-size:12px;font-weight:600;margin-right:6px}
+.feature {border:1px solid var(--line);background:#f8fafc;min-width:40px;padding:5px 10px;border-radius:6px;font-weight:500}
+.feature.active {background:#e1f6f1;border-color:#6dbeb1;color:#006b60}
+.network-drawing {
+  position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;
+  background:radial-gradient(#dbe6ec .85px, transparent 1px) 0 0 / 16px 16px,#f8fbfd;
+  border-radius:10px;border:1px solid #e1eaf0;flex:1;min-height:260px;
+}
+.network-drawing svg,.neuron-controls {display:block;width:min(96%,calc((clamp(260px,42vh,480px) - 44px)*2.06897))}
+.network-drawing svg {overflow:visible}
+.neuron-controls {position:relative;height:33px;margin-top:8px;color:var(--muted)}
+.neuron-controls div {display:flex;gap:8px;align-items:center;justify-content:center;height:26px;font-size:12px;font-weight:600;position:absolute;transform:translateX(-50%)}
+.input-node,.prediction-node,.physics-node {fill:#fff;stroke:#708fa7;stroke-width:1.6}
+.prediction-node,.physics-node {stroke:var(--teal);stroke-width:2}
+.node-text,.physics-node-text {font-size:14px;font-weight:650;fill:#184552;pointer-events:none}
+.activation-node {fill:transparent;stroke:#197f7b;stroke-width:1.5}
+.network-drawing [role=button]:hover {stroke:#153c55;stroke-width:2.5}
+.network-drawing foreignObject canvas {display:block;width:100%;height:100%;border-radius:5px}
+.neuron-preview {position:absolute;pointer-events:none;width:19%;border:2px solid var(--teal);border-radius:8px;box-shadow:0 6px 22px #10283c30}
+.weight-key {font-size:12px;color:var(--muted);gap:7px 16px;margin:13px 0 16px}
+.weight-key i,.key-line,.key-truth {display:inline-block;width:18px;border-top:3px solid #008575;vertical-align:middle}
+.weight-key span:nth-child(2) i {border-color:var(--violet)}
+.weight-key span:last-child {margin-left:auto}
+.experiment {border-radius:8px;background:#edf8f7;color:#275057;padding:12px;font-size:13px}
+.experiment b {margin-right:7px;color:#006d60}
+.network-drawing.physics-network {margin:14px 0;min-height:0}
+.physics-network svg {width:min(99%,clamp(475px,74vh,840px))}
+.physics-edge {stroke:#87a3b5;stroke-width:1.8}
+.trainable-edge {stroke:var(--violet);stroke-width:2;stroke-dasharray:4 3}
+.physics-caption {font-weight:700;font-size:10px;fill:#496478;letter-spacing:.05em}
+.physics-formula {font-size:12px;font-weight:500;fill:#30485b;paint-order:stroke;stroke:#f8fbfd;stroke-width:4px}
+.parameter-badge {fill:#f2ebff;stroke:#9466cc;stroke-width:1.3}
+.badge-value {fill:#6839a7;font-size:13px;font-weight:700}
+.parameter-heading {margin-bottom:9px}
+h3 {font-size:15px;font-weight:650}
+.chart-key,.chart-title,.chart-scale,.loss-chart-heading,.legend,.options {font-size:12px;color:var(--muted)}
+.key-truth {border-top:2px dashed #475466;margin-left:7px}
+.parameter-charts {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.parameter-chart {border:1px solid var(--line);border-radius:9px;padding:10px;min-width:0}
+.chart-title,.loss-chart-heading>span {color:var(--ink);font-weight:600}
+.parameter-charts {grid-template-rows:auto auto auto;row-gap:0}
+.parameter-chart {display:grid;grid-template-rows:subgrid;grid-row:span 3}
+.chart-title strong {color:var(--teal);font-size:16px}
+.chart-title small,.loss-chart-heading small,.legend small {font-size:11px;color:var(--muted);font-weight:400}
+.truth-value {margin-left:auto;color:var(--muted);font-size:11px;font-weight:400}
+.chart-scale {margin-top:3px;font-size:11px}
+.chart-scale select,.loss-chart-heading select {padding:1px 3px;font-size:11px}
+.parameter-chart canvas,#loss-chart {min-width:0;display:block;width:100%;height:clamp(96px,13vh,144px);margin-top:5px}
+.range-warning {color:#a15421;font-size:11px}
+.losses {display:grid;grid-template-columns:1fr 1fr;margin:12px 0;gap:12px}
+.losses span {font-size:12px;color:var(--muted)}
+.losses strong {display:block;font-size:23px;font-weight:600;line-height:1.25;color:var(--teal)}
+.losses>div+div strong {color:var(--violet)}
+.loss-dot,.dot {display:inline-block;background:#008575;border-radius:50%;width:8px;height:8px;margin-right:4px}
+.test-dot,.negative {background:var(--violet)}
+#loss-chart {height:clamp(86px,11.5vh,130px)}
+.plot-wrap {position:relative;width:min(100%,clamp(220px,35vh,344px));margin:13px auto 0;border:1px solid #cedde4;border-radius:9px;overflow:hidden;cursor:crosshair;isolation:isolate}
+.plot-wrap canvas {display:block;width:100%}
+.plot-wrap canvas+canvas {position:absolute;inset:0;pointer-events:none}
+.axis-x,.axis-y {position:absolute;font-size:14px;font-weight:600;bottom:4px;right:7px}
+.axis-y {top:4px;left:7px;bottom:auto;right:auto}
+#probe {position:absolute;top:8px;right:8px;background:#122e42ed;color:white;width:88px;text-align:center;padding:5px 0;border-radius:5px;pointer-events:none;font-size:12px}
+.legend {margin:9px 0 12px;gap:8px;font-size:11px}
+.legend-gradient {height:7px;flex:1;border-radius:4px;background:linear-gradient(90deg,#a381df,#f9f9f9,#33bcac)}
+.options {border-top:1px solid var(--line);padding-top:12px;justify-content:space-between}
+.options label {cursor:pointer;display:flex;align-items:center;gap:5px}
+.options input {margin:0;width:15px;height:15px}
+footer {padding:0 var(--gutter) 20px;font-size:12px;color:var(--muted)}
+footer a {color:var(--teal)}
 :where(dialog){border:0;border-radius:5px;padding:24px;box-shadow:0 14px 50px #1b34353d;min-width:260px;color:#26343d}dialog::backdrop{background:#203c4055}dialog h2{margin-bottom:22px}dialog label{display:block;color:#74837f;font-size:12px;margin-bottom:6px}dialog input{width:100%;border:1px solid #cfdcd7;padding:8px;font:inherit}dialog form>div{display:flex;justify-content:flex-end;gap:8px;margin-top:20px}dialog button{border:0;padding:8px 12px;cursor:pointer;background:#edf2f0;color:#36564d}dialog .save-parameter{background:#198879;color:white}
-@media(max-width:1050px){.toolbar{gap:14px;flex-wrap:wrap}.workspace{grid-template-columns:165px minmax(320px,1fr);gap:22px}.output-panel{grid-column:2;max-width:420px}.network-drawing{height:300px}}
-@media(max-width:650px){.mast-inner{padding:15px 20px}.masthead h1{font-size:20px}.mast-mark{display:none}.toolbar{padding:14px 20px;gap:13px}.toolbar label{min-width:110px}.workspace{padding:24px 20px;display:block}.data-panel,.network-panel,.output-panel{margin-bottom:32px}.network-drawing{height:270px}.section-heading{flex-wrap:wrap}.output-panel{max-width:450px}.physics-control{max-width:320px}.parameter-heading{align-items:flex-start;flex-direction:column}.parameter-charts{gap:8px}.chart-title{flex-wrap:wrap}.chart-title small{margin-left:0}footer{padding:0 20px 24px}}
-
-/* Stable, labeled scientific plots, with light surface depth. */
-body{background:radial-gradient(ellipse at 50% 0%,#fff 0,#f4f7f5 72%)}
-.toolbar{box-shadow:0 2px 7px #234c4214,inset 0 1px #fff}
-.toolbar .timeline-control{min-width:145px;margin-left:auto}
-.timeline-control select{min-width:145px}
-.physics-detail{background:linear-gradient(180deg,#f8fbf9,#f3f7f4);border:1px solid #dce9e1;border-radius:6px;padding:10px 12px 8px;box-shadow:0 2px 8px #23483b0a,inset 0 1px #fff}
-.network-drawing.physics-network{height:215px}
-.parameter-heading h3{font-size:13px;color:#284e40}
-.parameter-heading>div>span{font-size:11px;color:#6f857a}
-.parameter-charts{gap:12px}
-.parameter-chart{margin:0;min-width:0;padding:8px 8px 5px;background:#fff;border:1px solid #dce8e1;border-radius:4px;box-shadow:0 1px 3px #3154430d}
-.chart-title{gap:6px;flex-wrap:wrap;line-height:1.2;min-height:20px;color:#365247;font-size:11px}
-.chart-title strong{font-size:14px;color:#087e6d}
-.chart-title small{font-size:10px;color:#6c8177}
-.chart-title .truth-value{margin-left:auto;color:#72877b;font-size:10px;white-space:nowrap}
-.chart-scale{display:flex;align-items:center;gap:5px;color:#71867a;font-size:10px;min-height:18px}
-.chart-scale select,.loss-chart-heading select{border:1px solid #d5e1da;border-radius:3px;background:#f9fbfa;color:#466257;padding:1px 4px;font-size:10px}
-.parameter-chart canvas{height:110px;width:100%;display:block}
-.loss-chart-heading{display:flex;justify-content:space-between;align-items:center;gap:6px;color:#3a584a;font-weight:650;font-size:11px;margin-top:4px}
-.loss-chart-heading small{font-size:10px;color:#6f8578;font-weight:400}
-.loss-chart-heading label{font-weight:400;color:#71867a;white-space:nowrap}
-#loss-chart{height:100px;margin:2px 0 5px}
-.plot-wrap{width:min(100%,260px)}
-.range-warning{color:#a15421;font-size:10px;font-weight:650;line-height:1.3}
-.chart-scale .range-warning{margin-left:auto;text-align:right}
-.options input{accent-color:#168879}
-@media(max-width:1050px){.toolbar .timeline-control{margin-left:0}}
-@media(max-width:650px){.parameter-charts{grid-template-columns:1fr}.parameter-chart canvas{height:135px}.parameter-heading{gap:6px}.chart-title{min-height:0}}
-
-.github-link{display:inline-flex;align-items:center;justify-content:center;flex:none;width:38px;height:38px;border-radius:50%;color:#e7f3ef;transition:background-color .15s,color .15s}
-.github-link svg{width:23px;height:23px}
-.github-link:hover{background:#ffffff1c;color:#fff}
-.github-link:focus-visible{outline:2px solid #c6e6dc;outline-offset:2px}
-.features:not([hidden]) + .network-drawing{margin-top:16px}
-
-.mast-inner{display:grid;grid-template-columns:minmax(250px,310px) minmax(0,1fr) 38px;gap:22px}
-.astra-brand{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0;color:#eff8f6;text-decoration:none}
-.astra-brand strong{font-size:20px;line-height:1;letter-spacing:.02em;white-space:nowrap}
-.astra-brand strong u{text-decoration-thickness:2px;text-underline-offset:4px}
-.astra-brand small{font-size:10px;line-height:1.25;color:#b9d2c9}
-.astra-brand small span{display:block}
-.astra-brand small u{text-decoration-thickness:1px;text-underline-offset:2px}
-.astra-brand:focus-visible{outline:2px solid #c6e6dc;outline-offset:4px;border-radius:2px}
-.mast-copy{min-width:0}
-.mast-copy h1{font-size:clamp(16px,1.6vw,23px)}
-@media(max-width:800px){.mast-inner{grid-template-columns:minmax(0,1fr) 38px;gap:12px}.astra-brand{grid-column:1;grid-row:1}.github-link{grid-column:2;grid-row:1}.mast-copy{grid-column:1 / -1;grid-row:2}.mast-copy h1{font-size:19px}.astra-brand small{font-size:9px}}
-
 footer{padding-top:18px}footer p{margin:14px 0 0}.community{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;border-top:1px solid var(--line);padding-top:16px;font-size:12px;color:#617a70}.community-counts{display:flex;gap:18px;font-variant-numeric:tabular-nums}.community-like{border:1px solid #afd6c9;border-radius:5px;background:linear-gradient(#fff,#eef8f3);padding:7px 12px;color:#147d6f;font-size:12px;font-weight:650;box-shadow:0 1px 3px #23483b14}.community-like:hover:not(:disabled){background:#e2f3eb}.community-like[aria-pressed=true]{color:#6d518c;border-color:#cbb8db;background:#f4eef8}.community-like:disabled{opacity:.8}.community-status{color:#73867e;font-size:11px;line-height:1.4}@media(max-width:650px){footer{padding:0 20px 24px}.community{gap:10px 14px}}
+@media (max-height:820px) and (min-width:961px) {
+  .workspace {padding-top:12px}
+  .workspace>section {padding:13px}
+  .mast-inner {min-height:70px;padding-block:8px}
+  .toolbar {padding-block:8px}
+  .physics-network svg {width:min(99%,78vh)}
+  .losses {margin:7px 0}
+  .plot-wrap {margin-top:6px;width:min(100%,33vh)}
+  .features {margin:10px 0 14px}
+  .network-drawing.physics-network {margin:9px 0}
+  .parameter-chart {padding:7px}
+  .legend {margin:7px 0}
+  .options {padding-top:8px}
+}
+@media (max-width:1200px) {
+  .workspace {grid-template-columns:192px minmax(0,1fr) 276px;gap:11px}
+  .workspace>section {padding:12px}
+  .toolbar {gap:12px}
+  .toolbar label {font-size:11px}
+  .toolbar select {font-size:12px;padding:4px}
+  .dataset,.options {font-size:11px}
+  .dataset span {font-size:10px}
+  .datasets {gap:6px}
+  .switch-label {font-size:12px}
+  .transport {gap:2px}
+  .epoch {padding-right:10px}
+  .chart-title {gap:3px}
+  .truth-value {width:100%}
+  .weight-key span:last-child {margin:0}
+  .features {gap:5px}
+  .feature {min-width:34px;padding:4px 6px}
+  .loss-chart-heading small,.legend small {display:none}
+}
+@media (max-width:960px) {
+  .mast-inner {gap:14px}
+  .mast-copy {padding-left:14px}
+  .toolbar {display:grid;grid-template-columns:repeat(5,1fr);gap:9px}
+  .transport {grid-column:1/3;justify-content:start}
+  .epoch {grid-column:3/-1;border:none;display:flex;align-items:center;gap:9px}
+  .toolbar label,.toolbar .timeline-control {margin:0;max-width:none}
+  .workspace {grid-template-columns:minmax(0,1fr) 280px}
+  .data-panel {grid-column:1/-1;display:grid;grid-template-columns:185px 1fr 1fr 1fr;align-items:center;gap:5px 14px}
+  .data-panel h2,.data-panel .hint {display:none}
+  .datasets {margin:0;grid-row:1/5}
+  .slider-label {grid-row:1}
+  input[type=range] {grid-row:2;margin:0}
+  .physics-control {margin:0;padding:0;border:0;grid-column:3/-1;grid-row:3/5}
+  .text-button {grid-row:3/5}
+  #physics-help {margin:0}
+  .neuron-controls div {gap:3px}
+  .neuron-controls button {width:21px;height:21px}
+  .chart-title small {display:none}
+}
+@media (max-width:740px) {
+  .mast-inner {flex-wrap:wrap;gap:8px}
+  .mast-copy {border:none;padding:0;width:100%;order:3}
+  .mast-copy p {font-size:12px}
+  .astra-brand small {font-size:9px}
+  .toolbar {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .transport,.epoch {grid-column:auto}
+  .transport {gap:0}
+  .epoch {justify-content:flex-end}
+  .transport .icon-button {width:29px}
+  #fast {width:41px}
+  .transport .play {width:40px;height:40px}
+  .parameter-charts {grid-template-rows:repeat(6,auto)}
+  .parameter-chart:first-child {margin-bottom:10px}
+  .network-panel {min-width:0}
+  .network-drawing.physics-network {overflow-x:auto;align-items:start}
+  .network-drawing.physics-network svg {width:100%;min-width:0}
+  .physics-caption {font-size:12px}
+  .physics-formula {font-size:14px}
+  .badge-value {font-size:15px}
+  .physics-network {scrollbar-width:thin}
+  .toolbar .timeline-control {grid-column:1/-1;display:flex;align-items:center;gap:12px;white-space:nowrap}
+  .workspace {grid-template-columns:1fr;padding-top:12px}
+  .data-panel {grid-template-columns:1fr 1fr;gap:9px}
+  .datasets {grid-row:1/5;gap:3px}
+  .dataset {font-size:10px;padding:3px 0}
+  .slider-label,input[type=range] {grid-row:auto;grid-column:2;font-size:12px}
+  .text-button {grid-column:1;grid-row:5/7;font-size:12px}
+  .physics-control {grid-row:7;grid-column:1/-1}
+  .switch-label small {display:none}
+  .network-drawing {min-height:0}
+  .network-drawing svg,.neuron-controls {width:97%}
+  .network-drawing.physics-network {padding:6px 0}
+  .neuron-controls div {font-size:10px;gap:2px}
+  .neuron-controls button {width:20px}
+  .parameter-charts {grid-template-columns:1fr}
+  .truth-value {width:auto}
+  .chart-title small,.legend small {display:inline}
+  .plot-wrap {width:min(100%,365px)}
+  .output-panel {display:block}
+  .features {margin:12px 0}
+  .features:before {display:none}
+  .weight-key {font-size:11px}
+  .options {font-size:12px}
+}
+@media (max-width:370px) {
+  :root {--gutter:8px}
+  .toolbar {gap:7px}
+  .transport {gap:0}
+  .epoch span {font-size:11px}
+  .epoch strong {font-size:21px}
+  .github-link {width:30px;height:30px}
+  .neuron-controls div {gap:1px}
+  .neuron-controls button {width:17px}
+}

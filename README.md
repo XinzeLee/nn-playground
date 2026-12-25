@@ -34,7 +34,7 @@ npm run build  # regenerate the browser bundle after editing JavaScript
 npm test       # check the bundle and run tests
 ```
 
-There are no npm dependencies.
+The app and unit tests have no npm dependencies. See the [benchmark results and browser checks](docs/performance.md) for the optional performance tests.
 
 ## Attribution
 
