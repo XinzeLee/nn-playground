@@ -34,6 +34,8 @@ jobs:
         run: |
           mkdir _site
           cp index.html style.css playground.bundle.js THIRD_PARTY_APACHE_LICENSE.txt _site/
+          # Match the explorers' typeface on Pages while keeping the offline app self-contained.
+          sed -i '1i@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@550;700&display=swap");' _site/style.css
       - name: Configure GitHub Pages
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
